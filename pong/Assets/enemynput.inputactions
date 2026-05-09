@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "name": "enemynput",
+    "maps": [
+        {
+            "name": "enemy",
+            "id": "40e13ec5-715b-4923-bf36-ba878071dd9e",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "cf04931b-7832-4f7a-acaa-9dbc6de6c052",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "2D Vector",
+                    "id": "71045943-ca27-4648-8acc-5b9b5fd5ec79",
+                    "path": "2DVector",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "up",
+                    "id": "ef7724cd-bcb1-40fe-b9d6-02ecdd293d7e",
+                    "path": "<Keyboard>/upArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "down",
+                    "id": "7157841f-b698-4a46-bd88-ae4aa2e2d497",
+                    "path": "<Keyboard>/downArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
